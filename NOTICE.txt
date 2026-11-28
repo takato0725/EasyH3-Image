@@ -1,0 +1,5 @@
+MiniMax-H3-Image is licensed under the MiniMax-H3-Image Community License Agreement, Copyright © 2026 MiniMax. All Rights Reserved.
+
+EasyH3 Image does not include the MiniMax-H3-Image model files. They are downloaded from Hugging Face (Comfy-Org/MiniMax-H3-Image) during installation.
+The full license text is saved as LICENSE_MiniMax-H3-Image.txt in this folder during installation.
+License: https://huggingface.co/MiniMaxAI/MiniMax-H3-Image/blob/main/LICENSE
